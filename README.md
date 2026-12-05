@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-05](archive/2026/12/2026-12-05.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-05 03:00 UTC. **37** days archived.
+Top 10 of 45 stories so far, last updated 2026-12-05 12:00 UTC. **37** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) <sub>an.dywa.ng</sub> | 791 | [555](https://news.ycombinator.com/item?id=50762585) |
-| 2 | [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) <sub>noemamag.com</sub> | 495 | [345](https://news.ycombinator.com/item?id=50757517) |
-| 3 | [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) <sub>tornikeo.com</sub> | 454 | [257](https://news.ycombinator.com/item?id=50757548) |
-| 4 | [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) <sub>cleanyour.tv</sub> | 430 | [157](https://news.ycombinator.com/item?id=50762368) |
-| 5 | [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) <sub>blesswrong.com</sub> | 385 | [290](https://news.ycombinator.com/item?id=50764235) |
-| 6 | [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) <sub>blog.hboeck.de</sub> | 351 | [74](https://news.ycombinator.com/item?id=50758376) |
-| 7 | [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) <sub>spectrum.ieee.org</sub> | 318 | [180](https://news.ycombinator.com/item?id=50764475) |
-| 8 | [Got PQC?](https://www.gotpqc.com) <sub>gotpqc.com</sub> | 308 | [157](https://news.ycombinator.com/item?id=50759568) |
-| 9 | [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) <sub>timdbg.com</sub> | 305 | [141](https://news.ycombinator.com/item?id=50758542) |
-| 10 | [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) <sub>schneier.com</sub> | 305 | [138](https://news.ycombinator.com/item?id=50767100) |
+| 1 | [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) <sub>an.dywa.ng</sub> | 917 | [627](https://news.ycombinator.com/item?id=50762585) |
+| 2 | [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) <sub>echo.ls</sub> | 641 | [309](https://news.ycombinator.com/item?id=50768834) |
+| 3 | [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/) <sub>noemamag.com</sub> | 596 | [405](https://news.ycombinator.com/item?id=50757517) |
+| 4 | [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) <sub>cleanyour.tv</sub> | 538 | [181](https://news.ycombinator.com/item?id=50762368) |
+| 5 | [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) <sub>blesswrong.com</sub> | 504 | [360](https://news.ycombinator.com/item?id=50764235) |
+| 6 | [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) <sub>schneier.com</sub> | 458 | [195](https://news.ycombinator.com/item?id=50767100) |
+| 7 | [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/) <sub>tornikeo.com</sub> | 454 | [257](https://news.ycombinator.com/item?id=50757548) |
+| 8 | [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) <sub>spectrum.ieee.org</sub> | 371 | [219](https://news.ycombinator.com/item?id=50764475) |
+| 9 | [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html) <sub>blog.hboeck.de</sub> | 351 | [74](https://news.ycombinator.com/item?id=50758376) |
+| 10 | [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/) <sub>timdbg.com</sub> | 338 | [150](https://news.ycombinator.com/item?id=50758542) |
 <!-- digest:end -->
