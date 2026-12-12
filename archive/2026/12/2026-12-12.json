@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T14:52:19+00:00",
+  "snapshots": 1,
+  "stories": [
+    {
+      "id": 50857431,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "points": 1576,
+      "comments": 870,
+      "by": "sfkgtbor"
+    },
+    {
+      "id": 50859578,
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "points": 482,
+      "comments": 218,
+      "by": "tilt"
+    },
+    {
+      "id": 50852427,
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "points": 482,
+      "comments": 145,
+      "by": "johnwards"
+    },
+    {
+      "id": 50857365,
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "points": 414,
+      "comments": 77,
+      "by": "sourdecor"
+    },
+    {
+      "id": 50861500,
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "points": 402,
+      "comments": 90,
+      "by": "jdjxicndkso"
+    },
+    {
+      "id": 50859662,
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "points": 393,
+      "comments": 109,
+      "by": "RachelF"
+    },
+    {
+      "id": 50863065,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "points": 370,
+      "comments": 113,
+      "by": "LatentFox"
+    },
+    {
+      "id": 50860580,
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "points": 344,
+      "comments": 83,
+      "by": "rowbin"
+    },
+    {
+      "id": 50838363,
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "points": 318,
+      "comments": 79,
+      "by": "simedw"
+    },
+    {
+      "id": 50853931,
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "points": 304,
+      "comments": 212,
+      "by": "soheilpro"
+    },
+    {
+      "id": 50854831,
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": null,
+      "points": 272,
+      "comments": 120,
+      "by": "Hack3r1729"
+    },
+    {
+      "id": 50788801,
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "points": 262,
+      "comments": 310,
+      "by": "duggan"
+    },
+    {
+      "id": 50859459,
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "points": 224,
+      "comments": 61,
+      "by": "lioeters"
+    },
+    {
+      "id": 50862859,
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "points": 198,
+      "comments": 68,
+      "by": "neil_macintyre"
+    },
+    {
+      "id": 50825488,
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "points": 166,
+      "comments": 162,
+      "by": "louwrentius"
+    },
+    {
+      "id": 50860741,
+      "title": "What's new in TensorFlow 2.22",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "points": 152,
+      "comments": 39,
+      "by": "bear_with_me"
+    },
+    {
+      "id": 50864336,
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "points": 134,
+      "comments": 78,
+      "by": "DeepLogin"
+    },
+    {
+      "id": 50864434,
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "points": 60,
+      "comments": 31,
+      "by": "plainprince"
+    },
+    {
+      "id": 50829379,
+      "title": "Managing Ubuntu Desktops \"As Code\"",
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "points": 57,
+      "comments": 34,
+      "by": "psxuaw"
+    },
+    {
+      "id": 50864702,
+      "title": "Majority of proposed data centres in Texas do not have customers",
+      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "points": 47,
+      "comments": 23,
+      "by": "thm"
+    },
+    {
+      "id": 50864711,
+      "title": "What the Old Internet Was and Why It Was Better",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "points": 40,
+      "comments": 30,
+      "by": "rapnie"
+    },
+    {
+      "id": 50864368,
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "points": 39,
+      "comments": 11,
+      "by": "versionninja"
+    },
+    {
+      "id": 50853798,
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "points": 34,
+      "comments": 4,
+      "by": "JKCalhoun"
+    },
+    {
+      "id": 50838312,
+      "title": "The Swamp of Brilliant Ideas",
+      "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+      "points": 33,
+      "comments": 6,
+      "by": "surprisetalk"
+    },
+    {
+      "id": 50811287,
+      "title": "A brief story about file formats and shipping containers",
+      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+      "points": 33,
+      "comments": 1,
+      "by": "amacneil"
+    },
+    {
+      "id": 50829712,
+      "title": "Theorems That Scale",
+      "url": "https://theorem.dev/blog/theorems-that-scale/",
+      "points": 23,
+      "comments": 1,
+      "by": "eatitraw"
+    },
+    {
+      "id": 50865159,
+      "title": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "points": 20,
+      "comments": 21,
+      "by": "ieie3366"
+    },
+    {
+      "id": 50854813,
+      "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+      "points": 9,
+      "comments": 1,
+      "by": "zdw"
+    },
+    {
+      "id": 50865651,
+      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+      "url": "https://github.com/Azzurriii/egron",
+      "points": 5,
+      "comments": 2,
+      "by": "azzurriii"
+    },
+    {
+      "id": 50829295,
+      "title": "Topology and Homotopy Groups of Spheres",
+      "url": "https://tobilehman.com/math/homotopy/",
+      "points": 5,
+      "comments": 0,
+      "by": "mathgenius"
+    }
+  ]
+}
