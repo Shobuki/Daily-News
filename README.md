@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-17](archive/2026/12/2026-12-17.md)
+### Latest: [2026-12-18](archive/2026/12/2026-12-18.md)
 
-Top 10 of 74 stories so far, last updated 2026-12-17 19:54 UTC. **49** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-18 00:43 UTC. **50** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [The end of Anna's Archive](https://annas-archive.gl/) <sub>annas-archive.gl</sub> | 3439 | [842](https://news.ycombinator.com/item?id=50924202) |
-| 2 | [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) <sub>news.ycombinator.com</sub> | 2399 | [976](https://news.ycombinator.com/item?id=50927980) |
-| 3 | [Own Your Phone](https://www.ownyourphone.org/) <sub>ownyourphone.org</sub> | 1672 | [477](https://news.ycombinator.com/item?id=50925154) |
-| 4 | [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) <sub>news.ycombinator.com</sub> | 1324 | [594](https://news.ycombinator.com/item?id=50927814) |
-| 5 | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) <sub>openmedia.org</sub> | 920 | [250](https://news.ycombinator.com/item?id=50936183) |
-| 6 | [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) <sub>windscribe.com</sub> | 827 | [174](https://news.ycombinator.com/item?id=50926931) |
-| 7 | [Internet Friends](https://xkcd.com/3338/) <sub>xkcd.com</sub> | 806 | [182](https://news.ycombinator.com/item?id=50924121) |
-| 8 | [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) <sub>blog.google</sub> | 672 | [310](https://news.ycombinator.com/item?id=50921547) |
-| 9 | [Opus5.5 safeguards trigger when asking about Huawei GPU and local models](https://news.ycombinator.com/item?id=50933107) <sub>news.ycombinator.com</sub> | 620 | [297](https://news.ycombinator.com/item?id=50933107) |
-| 10 | [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) <sub>opencode.ai</sub> | 619 | [328](https://news.ycombinator.com/item?id=50936753) |
+| 1 | [Internet Friends](https://xkcd.com/3338/) <sub>xkcd.com</sub> | 1740 | [347](https://news.ycombinator.com/item?id=50924121) |
+| 2 | [Own Your Phone](https://www.ownyourphone.org/) <sub>ownyourphone.org</sub> | 1736 | [499](https://news.ycombinator.com/item?id=50925154) |
+| 3 | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) <sub>openmedia.org</sub> | 1222 | [345](https://news.ycombinator.com/item?id=50936183) |
+| 4 | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) <sub>mistral.ai</sub> | 891 | [242](https://news.ycombinator.com/item?id=50940325) |
+| 5 | [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) <sub>opencode.ai</sub> | 791 | [454](https://news.ycombinator.com/item?id=50936753) |
+| 6 | [Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107) <sub>news.ycombinator.com</sub> | 696 | [322](https://news.ycombinator.com/item?id=50933107) |
+| 7 | [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177) <sub>news.ycombinator.com</sub> | 618 | [235](https://news.ycombinator.com/item?id=50936177) |
+| 8 | [Claude Conjectures](https://www.anthropic.com/conjectures) <sub>anthropic.com</sub> | 457 | [266](https://news.ycombinator.com/item?id=50938868) |
+| 9 | [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/) <sub>standingpad.org</sub> | 407 | [294](https://news.ycombinator.com/item?id=50931374) |
+| 10 | [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) <sub>thijs.net</sub> | 380 | [125](https://news.ycombinator.com/item?id=50930817) |
 <!-- digest:end -->
