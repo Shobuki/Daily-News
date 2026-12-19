@@ -16,20 +16,20 @@ python scripts/digest.py
 ```
 
 <!-- digest:start -->
-### Latest: [2026-12-18](archive/2026/12/2026-12-18.md)
+### Latest: [2026-12-19](archive/2026/12/2026-12-19.md)
 
-Top 10 of 78 stories so far, last updated 2026-12-18 22:07 UTC. **50** days archived.
+Top 10 of 30 stories so far, last updated 2026-12-19 05:18 UTC. **51** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Internet Friends](https://xkcd.com/3338/) <sub>xkcd.com</sub> | 2789 | [577](https://news.ycombinator.com/item?id=50924121) |
-| 2 | [Own Your Phone](https://www.ownyourphone.org/) <sub>ownyourphone.org</sub> | 1822 | [517](https://news.ycombinator.com/item?id=50925154) |
-| 3 | [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) <sub>openmedia.org</sub> | 1598 | [456](https://news.ycombinator.com/item?id=50936183) |
-| 4 | [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) <sub>mistral.ai</sub> | 1585 | [376](https://news.ycombinator.com/item?id=50940325) |
-| 5 | [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) <sub>murugappan.com</sub> | 1061 | [286](https://news.ycombinator.com/item?id=50951237) |
-| 6 | [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) <sub>opencode.ai</sub> | 1001 | [592](https://news.ycombinator.com/item?id=50936753) |
-| 7 | [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) <sub>thijs.net</sub> | 883 | [324](https://news.ycombinator.com/item?id=50930817) |
-| 8 | [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177) <sub>news.ycombinator.com</sub> | 710 | [281](https://news.ycombinator.com/item?id=50936177) |
-| 9 | [The Hacker News community in your city](https://meet.hn) <sub>meet.hn</sub> | 704 | [249](https://news.ycombinator.com/item?id=50947153) |
-| 10 | [Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107) <sub>news.ycombinator.com</sub> | 696 | [322](https://news.ycombinator.com/item?id=50933107) |
+| 1 | [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) <sub>project-elyx.github.io</sub> | 982 | [291](https://news.ycombinator.com/item?id=50955002) |
+| 2 | [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) <sub>blog.google</sub> | 644 | [535](https://news.ycombinator.com/item?id=50953587) |
+| 3 | [Anthropic's Rattle Language](https://github.com/anthropics/rattle) <sub>github.com</sub> | 612 | [371](https://news.ycombinator.com/item?id=50953345) |
+| 4 | [Lies, damned lies, and AI benchmarks](https://hamel.dev/blog/posts/benchmarks/) <sub>hamel.dev</sub> | 512 | [180](https://news.ycombinator.com/item?id=50948647) |
+| 5 | [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) <sub>openai.com</sub> | 422 | [191](https://news.ycombinator.com/item?id=50953208) |
+| 6 | [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) <sub>dev.meta.ai</sub> | 420 | [131](https://news.ycombinator.com/item?id=50957517) |
+| 7 | [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) <sub>therecord.media</sub> | 412 | [78](https://news.ycombinator.com/item?id=50955223) |
+| 8 | [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) <sub>modulovalue.com</sub> | 385 | [91](https://news.ycombinator.com/item?id=50958822) |
+| 9 | [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) <sub>portwatch-vi.xyz</sub> | 307 | [286](https://news.ycombinator.com/item?id=50957790) |
+| 10 | [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/) <sub>cockroachlabs.com</sub> | 280 | [182](https://news.ycombinator.com/item?id=50957123) |
 <!-- digest:end -->
