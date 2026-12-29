@@ -18,18 +18,18 @@ python scripts/digest.py
 <!-- digest:start -->
 ### Latest: [2026-12-29](archive/2026/12/2026-12-29.md)
 
-Top 10 of 30 stories so far, last updated 2026-12-29 07:07 UTC. **61** days archived.
+Top 10 of 52 stories so far, last updated 2026-12-29 17:21 UTC. **61** days archived.
 
 | # | Story | Points | Comments |
 |--:|---|--:|--:|
-| 1 | [Time to DeClaude](https://de-claude.net/) <sub>de-claude.net</sub> | 1557 | [338](https://news.ycombinator.com/item?id=51093837) |
-| 2 | [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) <sub>apnews.com</sub> | 998 | [2135](https://news.ycombinator.com/item?id=51083354) |
-| 3 | [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) <sub>github.com</sub> | 883 | [305](https://news.ycombinator.com/item?id=51093851) |
-| 4 | [Claymation with Three.js](https://github.com/fournarin/claymation) <sub>github.com</sub> | 776 | [133](https://news.ycombinator.com/item?id=51090336) |
-| 5 | [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) <sub>lwn.net</sub> | 740 | [355](https://news.ycombinator.com/item?id=51093501) |
-| 6 | [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) <sub>lava.security</sub> | 531 | [137](https://news.ycombinator.com/item?id=51090466) |
-| 7 | [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) <sub>fredgao.com</sub> | 478 | [246](https://news.ycombinator.com/item?id=51093131) |
-| 8 | [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) <sub>publicdomainreview.org</sub> | 400 | [121](https://news.ycombinator.com/item?id=51092981) |
-| 9 | [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) <sub>support.claude.com</sub> | 390 | [266](https://news.ycombinator.com/item?id=51097445) |
-| 10 | [QBasically](https://www.qbasically.com/) <sub>qbasically.com</sub> | 250 | [96](https://news.ycombinator.com/item?id=51089265) |
+| 1 | [Time to DeClaude](https://de-claude.net/) <sub>de-claude.net</sub> | 1981 | [490](https://news.ycombinator.com/item?id=51093837) |
+| 2 | [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) <sub>support.claude.com</sub> | 1013 | [705](https://news.ycombinator.com/item?id=51097445) |
+| 3 | [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) <sub>apnews.com</sub> | 998 | [2135](https://news.ycombinator.com/item?id=51083354) |
+| 4 | [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) <sub>github.com</sub> | 883 | [305](https://news.ycombinator.com/item?id=51093851) |
+| 5 | [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) <sub>fredgao.com</sub> | 832 | [398](https://news.ycombinator.com/item?id=51093131) |
+| 6 | [Claymation with Three.js](https://github.com/fournarin/claymation) <sub>github.com</sub> | 776 | [133](https://news.ycombinator.com/item?id=51090336) |
+| 7 | [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) <sub>blog.google</sub> | 746 | [422](https://news.ycombinator.com/item?id=51104011) |
+| 8 | [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/) <sub>lwn.net</sub> | 740 | [355](https://news.ycombinator.com/item?id=51093501) |
+| 9 | [OpenRouter for Uncensored Models](https://openuncensored.com) <sub>openuncensored.com</sub> | 611 | [202](https://news.ycombinator.com/item?id=51097527) |
+| 10 | [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027/) <sub>publicdomainreview.org</sub> | 567 | [218](https://news.ycombinator.com/item?id=51092981) |
 <!-- digest:end -->

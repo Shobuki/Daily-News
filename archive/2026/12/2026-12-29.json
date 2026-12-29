@@ -1,15 +1,23 @@
 {
   "date": "2026-12-29",
-  "updated_at": "2026-12-29T07:07:30+00:00",
-  "snapshots": 1,
+  "updated_at": "2026-12-29T17:21:34+00:00",
+  "snapshots": 2,
   "stories": [
     {
       "id": 51093837,
       "title": "Time to DeClaude",
       "url": "https://de-claude.net/",
-      "points": 1557,
-      "comments": 338,
+      "points": 1981,
+      "comments": 490,
       "by": "hdjY28"
+    },
+    {
+      "id": 51097445,
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "points": 1013,
+      "comments": 705,
+      "by": "matthieu_bl"
     },
     {
       "id": 51083354,
@@ -28,12 +36,28 @@
       "by": "prototo3"
     },
     {
+      "id": 51093131,
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "points": 832,
+      "comments": 398,
+      "by": "airhangerf15"
+    },
+    {
       "id": 51090336,
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation",
       "points": 776,
       "comments": 133,
       "by": "_doctor_love"
+    },
+    {
+      "id": 51104011,
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "points": 746,
+      "comments": 422,
+      "by": "acossta"
     },
     {
       "id": 51093501,
@@ -44,6 +68,22 @@
       "by": "LawnGnome"
     },
     {
+      "id": 51097527,
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "points": 611,
+      "comments": 202,
+      "by": "mmh0000"
+    },
+    {
+      "id": 51092981,
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "points": 567,
+      "comments": 218,
+      "by": "ChrisArchitect"
+    },
+    {
       "id": 51090466,
       "title": "Major breach of Ansible's official registry",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
@@ -52,28 +92,44 @@
       "by": "geerlingguy"
     },
     {
-      "id": 51093131,
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "points": 478,
-      "comments": 246,
-      "by": "airhangerf15"
-    },
-    {
-      "id": 51092981,
-      "title": "What will enter the public domain in 2027?",
-      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "points": 400,
-      "comments": 121,
-      "by": "ChrisArchitect"
-    },
-    {
-      "id": 51097445,
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "points": 390,
+      "id": 51102198,
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "points": 495,
       "comments": 266,
-      "by": "matthieu_bl"
+      "by": "g0xA52A2A"
+    },
+    {
+      "id": 51101985,
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "points": 419,
+      "comments": 156,
+      "by": "frabjoused"
+    },
+    {
+      "id": 51104148,
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "points": 375,
+      "comments": 178,
+      "by": "mudil"
+    },
+    {
+      "id": 51095312,
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "points": 342,
+      "comments": 67,
+      "by": "WaluigiBSOD"
+    },
+    {
+      "id": 51097400,
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "points": 317,
+      "comments": 120,
+      "by": "jxmorris12"
     },
     {
       "id": 51089265,
@@ -92,12 +148,20 @@
       "by": "razorbeamz"
     },
     {
-      "id": 51095312,
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-      "points": 183,
-      "comments": 39,
-      "by": "WaluigiBSOD"
+      "id": 51101836,
+      "title": "Times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "points": 223,
+      "comments": 49,
+      "by": "vincengomes"
+    },
+    {
+      "id": 51098599,
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "points": 188,
+      "comments": 83,
+      "by": "zdw"
     },
     {
       "id": 51092939,
@@ -108,20 +172,28 @@
       "by": "bookofjoe"
     },
     {
-      "id": 51097400,
-      "title": "Humane",
-      "url": "https://www.yanirnulman.com/humane",
-      "points": 157,
-      "comments": 65,
-      "by": "jxmorris12"
+      "id": 51102377,
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "url": "https://github.com/constantterm/gln",
+      "points": 159,
+      "comments": 110,
+      "by": "eab-"
     },
     {
-      "id": 51097527,
-      "title": "OpenRouter for Uncensored Models",
-      "url": "https://openuncensored.com",
-      "points": 128,
-      "comments": 62,
-      "by": "mmh0000"
+      "id": 51105330,
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "points": 126,
+      "comments": 36,
+      "by": "CostasSarantino"
+    },
+    {
+      "id": 51063549,
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "points": 122,
+      "comments": 19,
+      "by": "tosh"
     },
     {
       "id": 51093092,
@@ -132,12 +204,36 @@
       "by": "hakunin"
     },
     {
+      "id": 51104927,
+      "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+      "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+      "points": 116,
+      "comments": 87,
+      "by": "leephillips"
+    },
+    {
       "id": 51069475,
       "title": "Lockfree Programming: A Mental Model",
       "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
       "points": 115,
       "comments": 21,
       "by": "ibobev"
+    },
+    {
+      "id": 51104266,
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "url": "https://kantiai.com/",
+      "points": 109,
+      "comments": 52,
+      "by": "saretup"
+    },
+    {
+      "id": 51085018,
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "points": 101,
+      "comments": 45,
+      "by": "Diraan"
     },
     {
       "id": 51094636,
@@ -148,12 +244,36 @@
       "by": "Reubend"
     },
     {
+      "id": 51046697,
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "points": 88,
+      "comments": 35,
+      "by": "userbinator"
+    },
+    {
       "id": 51097345,
       "title": "Springer Nature websites offline for days after cyberattack",
       "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
       "points": 78,
       "comments": 42,
       "by": "1659447091"
+    },
+    {
+      "id": 51104907,
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "points": 78,
+      "comments": 9,
+      "by": "isoprophlex"
+    },
+    {
+      "id": 51104263,
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "points": 69,
+      "comments": 19,
+      "by": "cainxinth"
     },
     {
       "id": 51096845,
@@ -180,6 +300,14 @@
       "by": "jaypatelani"
     },
     {
+      "id": 51064980,
+      "title": "Brides-to-be eye 5-carat diamonds for under $5K as lab-grown prices plunge 30%",
+      "url": "https://nypost.com/2026/12/25/business/brides-to-be-eye-5-carat-diamonds-for-under-5k-as-lab-grown-prices-plunge-30-report/",
+      "points": 51,
+      "comments": 51,
+      "by": "bookofjoe"
+    },
+    {
       "id": 51078317,
       "title": "DOS64SMP \u2013 x86-64 DOS Extender",
       "url": "https://github.com/TheWhiteAmbit/dos64smp",
@@ -196,6 +324,14 @@
       "by": "frostbyte64"
     },
     {
+      "id": 51069843,
+      "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
+      "url": "https://github.com/everettjf/PocketNT",
+      "points": 41,
+      "comments": 10,
+      "by": "thunderbong"
+    },
+    {
       "id": 51099528,
       "title": "AI Is Making Everything Sound the Same",
       "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
@@ -204,12 +340,12 @@
       "by": "the-mitr"
     },
     {
-      "id": 51098599,
-      "title": "Gratitude in the Time of Private Equity",
-      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-      "points": 38,
-      "comments": 6,
-      "by": "zdw"
+      "id": 51104172,
+      "title": "Ask HN: With cheap cracked LLMs \u2013 will jailbreaking \"freemium\" services bloom?",
+      "url": null,
+      "points": 37,
+      "comments": 40,
+      "by": "go_elmo"
     },
     {
       "id": 51098063,
@@ -218,6 +354,22 @@
       "points": 28,
       "comments": 5,
       "by": "ChrisArchitect"
+    },
+    {
+      "id": 51106023,
+      "title": "Building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "points": 26,
+      "comments": 3,
+      "by": "freelaptops"
+    },
+    {
+      "id": 51097277,
+      "title": "The Accidental Fedora Packager: How One SSH Agent Turned into Twenty Packages",
+      "url": "https://hofstede.it/the-accidental-fedora-packager-how-one-ssh-agent-turned-into-twenty-packages/",
+      "points": 16,
+      "comments": 1,
+      "by": "zdw"
     },
     {
       "id": 51067945,
@@ -236,12 +388,36 @@
       "by": "oersted"
     },
     {
+      "id": 51106419,
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "points": 6,
+      "comments": 1,
+      "by": "plurby"
+    },
+    {
+      "id": 51086379,
+      "title": "Counting large numbers of events in small floating point registers",
+      "url": "https://dotat.at/@/2026-12-02-approx-count.html",
+      "points": 6,
+      "comments": 0,
+      "by": "surprisetalk"
+    },
+    {
       "id": 51079151,
       "title": "Show HN: gpucc \u2013 A C compiler that runs on the GPU",
       "url": "https://github.com/kklemon/gpucc",
       "points": 5,
       "comments": 0,
       "by": "kklemon"
+    },
+    {
+      "id": 51105800,
+      "title": "F/OSS Comics #18: The Birth of 386BSD",
+      "url": "https://fosscomics.com/posts/18.%20The%20Birth%20of%20386BSD/",
+      "points": 5,
+      "comments": 0,
+      "by": "so-cal-schemer"
     }
   ]
 }
