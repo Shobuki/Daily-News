@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "updated_at": "2026-12-30T17:08:45+00:00",
-  "snapshots": 2,
+  "updated_at": "2026-12-30T23:43:45+00:00",
+  "snapshots": 3,
   "stories": [
     {
       "id": 51104011,
@@ -31,8 +31,8 @@
       "id": 51090202,
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "url": null,
-      "points": 858,
-      "comments": 567,
+      "points": 1076,
+      "comments": 720,
       "by": "amarlearning"
     },
     {
@@ -44,12 +44,36 @@
       "by": "plurby"
     },
     {
+      "id": 51120999,
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "points": 827,
+      "comments": 415,
+      "by": "frabjoused"
+    },
+    {
       "id": 51109767,
       "title": "Ask HN: Best short but information dense books?",
       "url": null,
       "points": 740,
       "comments": 492,
       "by": "ex-aws-dude"
+    },
+    {
+      "id": 51120884,
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "points": 642,
+      "comments": 134,
+      "by": "jonathanhuang"
+    },
+    {
+      "id": 51119124,
+      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+      "points": 501,
+      "comments": 270,
+      "by": "cainxinth"
     },
     {
       "id": 51105330,
@@ -84,12 +108,28 @@
       "by": "giuliomagnifico"
     },
     {
+      "id": 51117176,
+      "title": "A list of websites that are closed for the holidays",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "points": 363,
+      "comments": 214,
+      "by": "hubraumhugo"
+    },
+    {
       "id": 51111927,
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
       "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
       "points": 353,
       "comments": 31,
       "by": "notfried"
+    },
+    {
+      "id": 51120843,
+      "title": "Shrooms.md \u2013 recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "points": 344,
+      "comments": 115,
+      "by": "idempotent_"
     },
     {
       "id": 51094394,
@@ -100,12 +140,12 @@
       "by": "882542F3884314B"
     },
     {
-      "id": 51117176,
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "points": 262,
-      "comments": 160,
-      "by": "hubraumhugo"
+      "id": 51121362,
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "points": 274,
+      "comments": 166,
+      "by": "speckx"
     },
     {
       "id": 51104864,
@@ -114,6 +154,14 @@
       "points": 260,
       "comments": 112,
       "by": "JohnLeitch"
+    },
+    {
+      "id": 51123718,
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "points": 260,
+      "comments": 99,
+      "by": "speckx"
     },
     {
       "id": 51106023,
@@ -148,12 +196,36 @@
       "by": "agusnicco"
     },
     {
+      "id": 51121469,
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "points": 208,
+      "comments": 57,
+      "by": "privacyishuman"
+    },
+    {
       "id": 51108394,
       "title": "We have forgotten that privacy is a means, not a goal [video]",
       "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
       "points": 190,
       "comments": 100,
       "by": "layer8"
+    },
+    {
+      "id": 51118740,
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "points": 169,
+      "comments": 50,
+      "by": "ryan-c"
+    },
+    {
+      "id": 51077779,
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "points": 163,
+      "comments": 111,
+      "by": "bookofjoe"
     },
     {
       "id": 51112813,
@@ -164,20 +236,20 @@
       "by": "ykgoon"
     },
     {
-      "id": 51119124,
-      "title": "'I'd like to speak to a human.' In California, that will soon be a right",
-      "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
-      "points": 160,
-      "comments": 83,
-      "by": "cainxinth"
-    },
-    {
       "id": 51115843,
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
       "url": "https://arxiv.org/abs/2612.42643",
       "points": 159,
       "comments": 53,
       "by": "matt_d"
+    },
+    {
+      "id": 51076195,
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "points": 157,
+      "comments": 55,
+      "by": "mands"
     },
     {
       "id": 51099258,
@@ -204,6 +276,14 @@
       "by": "titusblair"
     },
     {
+      "id": 51125724,
+      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "points": 117,
+      "comments": 27,
+      "by": "jacobedawson"
+    },
+    {
       "id": 51099219,
       "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
       "url": "https://melb.now/",
@@ -228,28 +308,28 @@
       "by": "marklit"
     },
     {
-      "id": 51077779,
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "id": 51125217,
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
       "points": 100,
-      "comments": 59,
-      "by": "bookofjoe"
+      "comments": 28,
+      "by": "ledoge"
     },
     {
-      "id": 51076195,
-      "title": "ARMing Java: digging into an obscure hardware JVM",
-      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
-      "points": 96,
-      "comments": 23,
-      "by": "mands"
+      "id": 51119282,
+      "title": "Debunking the cats vs. snakes response time myth",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "points": 99,
+      "comments": 75,
+      "by": "pombo"
     },
     {
-      "id": 51118740,
-      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-      "points": 95,
-      "comments": 27,
-      "by": "ryan-c"
+      "id": 51115743,
+      "title": "Surging electricity investment is transforming life in the global south",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "points": 99,
+      "comments": 146,
+      "by": "andsoitis"
     },
     {
       "id": 51106701,
@@ -268,6 +348,30 @@
       "by": "champike"
     },
     {
+      "id": 51125003,
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "points": 88,
+      "comments": 19,
+      "by": "upofadown"
+    },
+    {
+      "id": 51123175,
+      "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+      "url": "https://massr.net/maths/two-synthetic-rh/",
+      "points": 78,
+      "comments": 49,
+      "by": "Immediate-Paper"
+    },
+    {
+      "id": 51123381,
+      "title": "Terminal Graphics Kit",
+      "url": "https://www.tgk.dev/",
+      "points": 78,
+      "comments": 40,
+      "by": "Rezo"
+    },
+    {
       "id": 51114179,
       "title": "France's National Assembly website defaced",
       "url": "https://www.assemblee-nationale.fr/",
@@ -276,12 +380,12 @@
       "by": "LelouBil"
     },
     {
-      "id": 51120999,
-      "title": "Ladybird is now available for Windows",
-      "url": "https://ladybird.org/posts/windows-alpha/",
-      "points": 75,
-      "comments": 6,
-      "by": "frabjoused"
+      "id": 51097477,
+      "title": "Why you can't have more than 2,322,868 similarly\u2010named files in a Windows dir",
+      "url": "https://dreamstation.systems/personal/win83names.html",
+      "points": 72,
+      "comments": 22,
+      "by": "robinpie"
     },
     {
       "id": 51096515,
@@ -292,12 +396,20 @@
       "by": "jjba23"
     },
     {
-      "id": 51119282,
-      "title": "Debunking the cats vs. snakes response time myth",
-      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
-      "points": 54,
-      "comments": 37,
-      "by": "pombo"
+      "id": 51122670,
+      "title": "Ask HN: Which Linux distros are your favs?",
+      "url": null,
+      "points": 62,
+      "comments": 127,
+      "by": "herokaizer"
+    },
+    {
+      "id": 51125212,
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "points": 56,
+      "comments": 9,
+      "by": "nickdrozd"
     },
     {
       "id": 51103200,
@@ -316,12 +428,44 @@
       "by": "gidellav"
     },
     {
+      "id": 51122864,
+      "title": "Show HN: Strict \u2013 Peer-to-peer Mac screen sharing powered by Tailscale",
+      "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+      "points": 48,
+      "comments": 24,
+      "by": "jjeremycai"
+    },
+    {
+      "id": 51122861,
+      "title": "My Dinner with Rasputin (1924)",
+      "url": "https://longreads.com/2016/05/03/my-dinner-with-rasputin-2/",
+      "points": 48,
+      "comments": 18,
+      "by": "firefax"
+    },
+    {
+      "id": 51125566,
+      "title": "SlopBench: Model judges prefer revised essays 69-100%, human raters only 8%",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "points": 42,
+      "comments": 7,
+      "by": "stinger"
+    },
+    {
       "id": 51100388,
       "title": "Building a joyful and extensive font-testing machine",
       "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
       "points": 41,
       "comments": 3,
       "by": "chantepierre"
+    },
+    {
+      "id": 51122943,
+      "title": "Past Imperfect: The art of telling the full story",
+      "url": "https://yalereview.org/article/yiyun-li-past-imperfect",
+      "points": 34,
+      "comments": 5,
+      "by": "NaOH"
     },
     {
       "id": 51091612,
@@ -348,12 +492,28 @@
       "by": "amarcheschi"
     },
     {
+      "id": 51102497,
+      "title": "Why Copenhagen is the coolest place to knit",
+      "url": "https://www.ft.com/content/6ebd4c64-5dfc-4386-baca-1c495d3d1027",
+      "points": 28,
+      "comments": 20,
+      "by": "lexoj"
+    },
+    {
       "id": 51120164,
       "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
       "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
       "points": 23,
       "comments": 11,
       "by": "danirod"
+    },
+    {
+      "id": 51125868,
+      "title": "How to Install Anubis on SteamOS",
+      "url": "https://xeiaso.net/blog/2026/anubis-steam-deck/",
+      "points": 22,
+      "comments": 8,
+      "by": "xena"
     },
     {
       "id": 51099688,
@@ -364,12 +524,12 @@
       "by": "mortenjorck"
     },
     {
-      "id": 51120884,
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "points": 11,
-      "comments": 0,
-      "by": "jonathanhuang"
+      "id": 51095175,
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "points": 18,
+      "comments": 1,
+      "by": "dverlaeckt80"
     },
     {
       "id": 51090634,
@@ -386,6 +546,14 @@
       "points": 6,
       "comments": 2,
       "by": "Bender"
+    },
+    {
+      "id": 51125759,
+      "title": "A Forge for Fossil Repositories",
+      "url": "https://zeitforge.app/r/dmestas/quarry",
+      "points": 6,
+      "comments": 0,
+      "by": "generichuman"
     },
     {
       "id": 51091116,
